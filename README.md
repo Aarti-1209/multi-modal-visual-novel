@@ -38,7 +38,7 @@
 
 <p align="center">
   <img src="screenshots/frontpage.png" width="45%" alt="App front page">
-  <img src="screenshots/The End.png" width="45%" alt="Story ending screen">
+  <img src="screenshots/the_end.png" width="45%" alt="Story ending screen">
 </p>
 
 <p align="center">
